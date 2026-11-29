@@ -13,7 +13,7 @@
 # ================================================================
 
 # 是否启用自定义提交 (true/false)
-custom=false
+custom=ture
 
 # ==================== SUSFS 各分支的 commit hash ====================
 # 仅当 custom=true 时生效
@@ -28,4 +28,4 @@ gki-android16-6.12=
 
 # ==================== SukiSU-Nova 的 commit hash ====================
 # 仅当 custom=true 且使用 SukiSU-Nova 变体时生效
-sukisu=
+sukisu=c60f21b9e00e35e898f8d21e0612465b76b9beec
